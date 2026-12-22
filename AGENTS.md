@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Keep the invitation at `/` with TanStack Start; presentational sections and interactive controls live in `src/components` to keep the single-page invitation maintainable.
+- Store imported media in Lovable Assets and import their JSON pointers to preserve original media without binary files in Git.
